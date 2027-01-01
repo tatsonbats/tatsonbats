@@ -17,7 +17,7 @@ More on [my website](https://tatsonbats.github.io).
 
 💬 Ask me about: my new quant finance strategies ;)
 
-📫 How to reach me: you can personally [email](tatvam.bajoria@icloud.com) me or reach out on [linkedin](https://www.linkedin.com/in/tatvambajoria/) (usually where im most active)
+📫 How to reach me: you can personally email (tatvam.bajoria@icloud.com) me or reach out on [linkedin](https://www.linkedin.com/in/tatvambajoria/) (usually where im most active)
 
 <!--
 **tatsonbats/tatsonbats** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
